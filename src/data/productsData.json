@@ -1,0 +1,86 @@
+[
+    {
+        "id": 1,
+        "title": "Wireless Bluetooth Headphones",
+        "description": "Noise-cancelling over-ear headphones with 20 hours battery life.",
+        "category": "Electronics",
+        "price": 99.99
+    },
+    {
+        "id": 2,
+        "title": "Smartphone 128GB",
+        "description": "Latest model smartphone with 6.5-inch display and dual camera.",
+        "category": "Electronics",
+        "price": 699.0
+    },
+    {
+        "id": 3,
+        "title": "Casual Cotton T-Shirt",
+        "description": "Soft and breathable cotton t-shirt for everyday wear.",
+        "category": "Fashion",
+        "price": 15.5
+    },
+    {
+        "id": 4,
+        "title": "Men's Running Shoes",
+        "description": "Lightweight running shoes designed for comfort and durability.",
+        "category": "Fashion",
+        "price": 59.99
+    },
+    {
+        "id": 5,
+        "title": "Wooden Coffee Table",
+        "description": "Modern coffee table made of solid oak wood with a smooth finish.",
+        "category": "Furniture",
+        "price": 120.0
+    },
+    {
+        "id": 6,
+        "title": "Ergonomic Office Chair",
+        "description": "Adjustable office chair with lumbar support and breathable mesh back.",
+        "category": "Furniture",
+        "price": 199.99
+    },
+    {
+        "id": 7,
+        "title": "4K Ultra HD TV 55-inch",
+        "description": "Smart TV with 4K resolution, HDR, and built-in streaming apps.",
+        "category": "Electronics",
+        "price": 499.0
+    },
+    {
+        "id": 8,
+        "title": "Women's Leather Handbag",
+        "description": "Stylish handbag made of genuine leather with multiple compartments.",
+        "category": "Fashion",
+        "price": 85.0
+    },
+    {
+        "id": 9,
+        "title": "Dining Table Set",
+        "description": "6-seater wooden dining table with matching cushioned chairs.",
+        "category": "Furniture",
+        "price": 450.0
+    },
+    {
+        "id": 10,
+        "title": "Smartwatch Series 5",
+        "description": "Fitness and health tracking smartwatch with heart rate monitor.",
+        "category": "Electronics",
+        "price": 249.99
+    },
+    {
+        "id": 11,
+        "title": "Denim Jeans Slim Fit",
+        "description": "Classic slim-fit blue jeans with stretchable fabric for comfort.",
+        "category": "Fashion",
+        "price": 39.99
+    },
+    {
+        "id": 12,
+        "title": "Bookshelf 5-Tier",
+        "description": "Spacious 5-tier wooden bookshelf with a modern minimalist design.",
+        "category": "Furniture",
+        "price": 160.0
+    }
+]
